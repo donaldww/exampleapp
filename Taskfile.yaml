@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+version: "3"
+
+includes:
+  dist:
+    taskfile: ./Taskfile.dist.yaml
+  local:
+    taskfile: ./Taskfile.local.yaml
+    optional: true

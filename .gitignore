@@ -1,0 +1,48 @@
+# Go
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.coverprofile
+coverage/
+dist/
+build/
+vendor/
+go.work
+go.work.sum
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.pyc
+*.pyo
+.python-version
+
+# Env
+.env
+.env.*
+*.env
+
+# OS / editors
+.DS_Store
+Thumbs.db
+
+# Scratch
+*.log
+.tmp/
+.cache/
+.context/**/*
+!.context/.keep
+
+# Node (hybrid)
+node_modules/
+
+# Local Taskfile overrides
+Taskfile.local.yaml

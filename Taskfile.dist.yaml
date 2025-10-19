@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+version: "3"
+
+vars:
+  PROJECT:
+    sh: basename "$PWD"
+  APP: ""
+
+tasks:
+  build:
+    desc: Build binary into ./bin/
+    cmds:
+      - mkdir -p bin
+      - go build -o bin/{{.APP | default .PROJECT}} ./cmd/{{.APP | default .PROJECT}}
+    silent: true
+
+  run:
+    desc: Build (if needed) and run the app
+    cmds:
+      - task: build
+      - ./bin/{{.APP | default .PROJECT}}
+    silent: true
+
+  test:
+    desc: Run tests
+    cmds:
+      - go test ./...
+    silent: true
+
+  fmt:
+    desc: Format code
+    cmds:
+      - go fmt ./...
+    silent: true
+
+  list:
+    desc: Show available tasks
+    cmds:
+      - task --list
+    silent: true
