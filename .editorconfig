@@ -13,7 +13,7 @@ indent_size = 4
 # Go
 [*.go]
 indent_style = tab
-indent_size = 4
+indent_size = 3
 
 # Python
 [*.py]
